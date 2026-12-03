@@ -1,0 +1,491 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Resume - Cachyadi Woeichandra (51025017)</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link type="text/css" rel="stylesheet" href="css/blue.css" />
+<link type="text/css" rel="stylesheet" href="css/print.css" media="print"/>
+<!--[if IE 7]>
+<link href="css/ie7.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+<!--[if IE 6]>
+<link href="css/ie6.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+<script type="text/javascript" src="js/jquery-1.4.2.min.js"></script>
+<script type="text/javascript" src="js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="js/cufon.yui.js"></script>
+<script type="text/javascript" src="js/scrollTo.js"></script>
+<script type="text/javascript" src="js/myriad.js"></script>
+<script type="text/javascript" src="js/jquery.colorbox.js"></script>
+<script type="text/javascript" src="js/custom.js"></script>
+<script type="text/javascript">
+	Cufon.replace('h1,h2');
+</script>
+<style>
+	:root {
+		--bg-primary: #060913;
+		--card-bg: rgba(15, 23, 42, 0.78);
+		--accent-blue: #38bdf8;
+		--accent-emerald: #10b981;
+		--accent-gold: #fbbf24;
+		--text-main: #f8fafc;
+		--text-muted: #94a3b8;
+		--border-subtle: rgba(255, 255, 255, 0.08);
+	}
+
+	* {
+		box-sizing: border-box;
+		margin: 0;
+		padding: 0;
+	}
+
+	body {
+		font-family: 'Plus Jakarta Sans', sans-serif !important;
+		background-color: var(--bg-primary) !important;
+		background-image:
+			radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.14) 0%, transparent 45%),
+			radial-gradient(circle at 85% 80%, rgba(16, 185, 129, 0.14) 0%, transparent 45%),
+			linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+			linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px) !important;
+		background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px !important;
+		color: var(--text-main) !important;
+		min-height: 100vh;
+		overflow-x: hidden;
+	}
+
+	@keyframes fadeSlideUp {
+		from {
+			opacity: 0;
+			transform: translateY(28px);
+		}
+		to {
+			opacity: 1;
+			transform: translateY(0);
+		}
+	}
+
+	@keyframes pulseGlow {
+		0%, 100% {
+			box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6);
+		}
+		50% {
+			box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+		}
+	}
+
+	#wrapper {
+		width: 100% !important;
+		max-width: 920px;
+		margin: 0 auto !important;
+		padding: 36px 20px;
+	}
+
+	.wrapper-top,
+	.wrapper-mid,
+	.wrapper-bottom,
+	#paper,
+	.paper-top,
+	#paper-mid,
+	.paper-bottom {
+		background: transparent !important;
+		border: 0 !important;
+		box-shadow: none !important;
+		width: 100% !important;
+		height: auto !important;
+		position: static !important;
+		margin: 0 !important;
+		padding: 0 !important;
+	}
+
+	.resume-card {
+		position: relative;
+		width: 100%;
+		background: var(--card-bg);
+		backdrop-filter: blur(20px);
+		-webkit-backdrop-filter: blur(20px);
+		border: 1px solid var(--border-subtle);
+		padding: 40px 36px;
+		border-radius: 26px;
+		box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.75);
+		animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+		transition: border-color 0.4s ease, box-shadow 0.4s ease;
+	}
+
+	.resume-card::before {
+		content: '';
+		position: absolute;
+		top: 0;
+		left: 8%;
+		right: 8%;
+		height: 2px;
+		background: linear-gradient(90deg, transparent, var(--accent-blue), var(--accent-emerald), transparent);
+		opacity: 0.85;
+	}
+
+	.resume-card:hover {
+		border-color: rgba(56, 189, 248, 0.3);
+		box-shadow: 0 35px 70px -15px rgba(0, 0, 0, 0.85), 0 0 35px rgba(56, 189, 248, 0.12);
+	}
+
+	.header-section {
+		display: flex;
+		align-items: center;
+		gap: 28px;
+		padding-bottom: 28px;
+		margin-bottom: 24px;
+		border-bottom: 1px solid var(--border-subtle);
+	}
+
+	.profile-wrapper {
+		position: relative;
+		display: inline-block;
+		flex-shrink: 0;
+	}
+
+	.profile-wrapper::after {
+		content: '';
+		position: absolute;
+		inset: -6px;
+		border-radius: 50%;
+		background: linear-gradient(135deg, var(--accent-blue), var(--accent-emerald), var(--accent-gold));
+		z-index: -1;
+		opacity: 0.75;
+		transition: transform 0.6s ease, opacity 0.4s ease;
+	}
+
+	.profile-wrapper:hover::after {
+		transform: rotate(180deg) scale(1.04);
+		opacity: 1;
+	}
+
+	.profile-wrapper img.portrait {
+		width: 132px;
+		height: 132px;
+		border-radius: 50%;
+		object-fit: cover;
+		border: 4px solid #0b1120;
+		display: block;
+		float: none !important;
+		margin: 0 !important;
+		transition: transform 0.4s ease;
+	}
+
+	.profile-wrapper:hover img.portrait {
+		transform: scale(1.03);
+	}
+
+	.status-dot {
+		position: absolute;
+		bottom: 6px;
+		right: 6px;
+		width: 15px;
+		height: 15px;
+		background-color: var(--accent-emerald);
+		border: 3px solid #0b1120;
+		border-radius: 50%;
+		animation: pulseGlow 2.2s infinite;
+	}
+
+	.self-info {
+		flex: 1;
+		min-width: 0;
+	}
+
+	.self-info h1.name {
+		font-family: 'Plus Jakarta Sans', sans-serif !important;
+		font-size: 28px;
+		font-weight: 700;
+		letter-spacing: -0.4px;
+		line-height: 1.2;
+		margin-bottom: 8px;
+		background: linear-gradient(to right, #ffffff, #cbd5e1);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+	}
+
+	.role-tag {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		padding: 6px 14px;
+		border-radius: 999px;
+		background: rgba(56, 189, 248, 0.08);
+		border: 1px solid rgba(56, 189, 248, 0.22);
+		color: var(--accent-blue);
+		font-size: 13px;
+		font-weight: 600;
+		margin-bottom: 14px;
+	}
+
+	.contact-list {
+		list-style: none !important;
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 8px 14px;
+	}
+
+	.contact-list li {
+		background: transparent !important;
+		padding: 6px 12px !important;
+		border-radius: 10px;
+		background-color: rgba(255, 255, 255, 0.03) !important;
+		border: 1px solid rgba(255, 255, 255, 0.05);
+		font-size: 13px;
+		color: #e2e8f0;
+		line-height: 1.4 !important;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+
+	.resume-card .entry {
+		float: none !important;
+		width: 100% !important;
+		margin: 0 0 16px 0 !important;
+		padding: 22px 24px !important;
+		background: rgba(15, 23, 42, 0.65);
+		border: 1px solid rgba(255, 255, 255, 0.06);
+		border-radius: 18px;
+		transition: all 0.3s ease;
+	}
+
+	.resume-card .entry:last-child {
+		margin-bottom: 0 !important;
+	}
+
+	.resume-card .entry:hover {
+		background: rgba(30, 41, 59, 0.78);
+		border-color: rgba(56, 189, 248, 0.25);
+	}
+
+	.resume-card .entry h2 {
+		font-family: 'Plus Jakarta Sans', sans-serif !important;
+		float: none !important;
+		width: 100% !important;
+		font-size: 14px !important;
+		font-weight: 700 !important;
+		text-transform: uppercase;
+		letter-spacing: 1.2px;
+		color: var(--accent-emerald) !important;
+		margin-bottom: 14px !important;
+		padding-bottom: 8px;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+	}
+
+	.resume-card .entry p {
+		font-size: 14px;
+		line-height: 1.7;
+		color: #cbd5e1;
+	}
+
+	.resume-card .content {
+		float: none !important;
+		width: 100% !important;
+		padding: 14px 16px;
+		margin-bottom: 12px;
+		border-radius: 14px;
+		background: rgba(255, 255, 255, 0.025);
+		border: 1px solid rgba(255, 255, 255, 0.04);
+	}
+
+	.resume-card .content:last-child {
+		margin-bottom: 0;
+	}
+
+	.resume-card .content h3 {
+		font-family: 'Plus Jakarta Sans', sans-serif !important;
+		font-size: 13px;
+		font-weight: 700;
+		color: var(--accent-blue);
+		margin-bottom: 6px;
+	}
+
+	.resume-card .content p em {
+		color: var(--accent-gold);
+		font-style: normal;
+		font-weight: 600;
+		font-size: 13px;
+	}
+
+	.resume-card ul.info {
+		margin: 10px 0 0 18px;
+		color: #cbd5e1;
+		font-size: 13.5px;
+		line-height: 1.65;
+	}
+
+	.resume-card ul.info li {
+		margin-bottom: 6px;
+	}
+
+	.resume-card ul.info code {
+		background: rgba(56, 189, 248, 0.14);
+		color: #7dd3fc;
+		padding: 2px 6px;
+		border-radius: 6px;
+		font-size: 12.5px;
+	}
+
+	.resume-card ul.skills {
+		list-style: none !important;
+		display: flex !important;
+		flex-wrap: wrap;
+		gap: 8px;
+		margin: 8px 0 0 0 !important;
+		padding: 0 !important;
+	}
+
+	.resume-card ul.skills li {
+		float: none !important;
+		width: auto !important;
+		font-size: 12px !important;
+		font-weight: 600;
+		padding: 6px 13px !important;
+		margin: 0 !important;
+		border-radius: 999px;
+		background: rgba(16, 185, 129, 0.1) !important;
+		color: #34d399 !important;
+		border: 1px solid rgba(16, 185, 129, 0.25);
+		transition: all 0.25s ease;
+	}
+
+	.resume-card ul.skills li:hover {
+		background: var(--accent-emerald) !important;
+		color: #060913 !important;
+		transform: translateY(-2px);
+	}
+
+	@media (max-width: 700px) {
+		.header-section {
+			flex-direction: column;
+			text-align: center;
+			gap: 18px;
+		}
+		.contact-list {
+			grid-template-columns: 1fr;
+			text-align: left;
+		}
+		.resume-card {
+			padding: 28px 20px;
+		}
+	}
+</style>
+</head>
+<body>
+<!-- Begin Wrapper -->
+<div id="wrapper">
+  <div class="wrapper-top"></div>
+  <div class="wrapper-mid">
+    <!-- Begin Paper -->
+    <div id="paper">
+      <div class="paper-top"></div>
+      <div id="paper-mid">
+        <div class="resume-card">
+          <div class="header-section">
+            <!-- Begin Image -->
+            <div class="profile-wrapper">
+              <img class="portrait" src="gambarsaya1.jpeg" alt="Cachyadi Woeichandra" />
+              <span class="status-dot" title="Active & Market Ready"></span>
+            </div>
+            <!-- End Image -->
+            <!-- Begin Personal Information -->
+            <div class="self-info">
+              <h1 class="name">Cachyadi Woeichandra</h1>
+              <div class="role-tag">Mahasiswa Sistem Informasi (NIM: 51025017) • Aspiring Trader & Investor</div>
+              <ul class="contact-list">
+                <li class="ad">Makassar, South Sulawesi</li>
+                <li class="mail">cachyadi_26@kharisma.ac.id</li>
+                <li class="tel">+6281525851149</li>
+                <li class="web">github.com/cachyadiwoeichandra-pixel</li>
+              </ul>
+            </div>
+            <!-- End Personal Information -->
+          </div>
+          <!-- Begin 1st Row -->
+          <div class="entry">
+            <h2>OBJECTIVE</h2>
+            <p>Mahasiswa program studi Sistem Informasi (NIM 51025017) yang berfokus pada pengembangan sistem informasi, analisis data, infrastruktur jaringan dan virtualisasi, serta riset pasar dan investasi. Berkomitmen membangun disiplin analitis, manajemen risiko, dan konsistensi eksekusi dalam karier teknologi maupun sebagai trader dan investor.</p>
+          </div>
+          <!-- End 1st Row -->
+          <!-- Begin 2nd Row -->
+          <div class="entry">
+            <h2>EDUCATION</h2>
+            <div class="content">
+              <h3>2025 - Sekarang</h3>
+              <p>Program Studi Sistem Informasi (NIM: 51025017) <br />
+                <em>Mahasiswa Sarjana Sistem Informasi</em></p>
+            </div>
+            <div class="content">
+              <h3>Sertifikasi & Pelatihan</h3>
+              <p>Microsoft Office Specialist (MOS) Excel Associate <br />
+                <em>Pengolahan Data, Analisis Spreadsheet, dan Pelaporan Terstruktur</em></p>
+            </div>
+          </div>
+          <!-- End 2nd Row -->
+          <!-- Begin 3rd Row -->
+          <div class="entry">
+            <h2>EXPERIENCE & PROJECTS</h2>
+            <div class="content">
+              <h3>2026</h3>
+              <p>Sistem Informasi, Analisis Data & Infrastruktur <br />
+                <em>Proyek Akademik & Praktikum</em></p>
+              <ul class="info">
+                <li>Membangun aplikasi desktop Java Swing (<code>mengeloladatasales</code> serta studi arsitektur polimorfisme pembayaran) dan basis data relasional SQL dengan join, agregasi, dan pengurutan.</li>
+                <li>Melakukan analisis statistik deskriptif serta regresi linier dan evaluasi model di Google Colab, pemodelan proses bisnis dengan Swimlane Activity Diagram, asesmen risiko aset dan ancaman SIAKAD, analisis QoS di Wireshark, serta virtualisasi dan <em>deployment</em> web di GitHub Pages, ByetHost, dan Firebase.</li>
+              </ul>
+            </div>
+            <div class="content">
+              <h3>2026</h3>
+              <p>Riset Pasar, Komunitas & Disiplin Latihan <br />
+                <em>Analisis Teknikal/Makro, Organisasi & Kebugaran</em></p>
+              <ul class="info">
+                <li>Menganalisis pergerakan harga aset kripto dan saham (termasuk grafik 4 jam ETH/USD) serta rilis indikator makroekonomi AS seperti Existing Home Sales, Michigan Consumer Sentiment, Housing Starts, Building Permits, dan Retail Sales MoM.</li>
+                <li>Menyusun program kerja latihan kebugaran dan kegiatan lintas UKM kampus (kebugaran, kempo, dan bulu tangkis), serta menjaga rutinitas latihan beban terstruktur 4 kali per minggu.</li>
+              </ul>
+            </div>
+          </div>
+          <!-- End 3rd Row -->
+          <!-- Begin 4th Row -->
+          <div class="entry">
+            <h2>SKILLS</h2>
+            <div class="content">
+              <h3>Tools & Platforms</h3>
+              <ul class="skills">
+                <li>Python</li>
+                <li>Java</li>
+                <li>SQL & MS Access</li>
+                <li>MS Excel (MOS)</li>
+                <li>VS Code & NetBeans</li>
+                <li>Google Colab</li>
+                <li>VirtualBox & VMware</li>
+                <li>Wireshark & FileZilla</li>
+                <li>GitHub & Firebase</li>
+              </ul>
+            </div>
+            <div class="content">
+              <h3>Focus Areas</h3>
+              <ul class="skills">
+                <li>Data Analysis</li>
+                <li>OOP & Databases</li>
+                <li>Network & Virtualization</li>
+                <li>Risk & Asset Analysis</li>
+                <li>Market & Macro Research</li>
+                <li>Trading & Investing</li>
+              </ul>
+            </div>
+          </div>
+          <!-- End 4th Row -->
+        </div>
+      </div>
+      <div class="clear"></div>
+      <div class="paper-bottom"></div>
+    </div>
+    <!-- End Paper -->
+  </div>
+  <div class="wrapper-bottom"></div>
+</div>
+<div id="message"><a href="#top" id="top-link">Go to Top</a></div>
+<!-- End Wrapper -->
+</body>
+</html>
